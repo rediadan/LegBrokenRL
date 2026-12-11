@@ -1,0 +1,27 @@
+# Unity generated caches
+ml-agents-release-4.0.3/Project/Library/
+ml-agents-release-4.0.3/Project/Temp/
+ml-agents-release-4.0.3/Project/Obj/
+ml-agents-release-4.0.3/Project/Build/
+ml-agents-release-4.0.3/Project/Builds/
+ml-agents-release-4.0.3/Project/Logs/
+ml-agents-release-4.0.3/Project/UserSettings/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.pidb
+*.booproj
+
+# Large training outputs & presentations (stored separately on Google Drive / local)
+ml-agents-release-4.0.3/Project/results/*
+!ml-agents-release-4.0.3/Project/results/README.md
+presentation/
+*.pptx
+*.ppt
+
+# Python caches
+__pycache__/
+*.pyc
+*.egg-info/

@@ -1,0 +1,44 @@
+behaviors:
+  GoldSpiderStompPPO:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 256
+      buffer_size: 4096
+      learning_rate: 0.0003
+      beta: 0.005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    time_horizon: 64
+    max_steps: 2000000
+    summary_freq: 4096
+    checkpoint_interval: 250000
+    keep_checkpoints: 9
+
+engine_settings:
+  time_scale: 5
+
+environment_parameters:
+  gold_expected_arenas: 8.0
+  gold_stomp_mode: 1.0
+  gold_stomp_near_foot_spawn: 1.0
+  gold_stomp_min_down_speed: 0.35
+  gold_stomp_ground_window: 0.04
+  gold_strike_min_lift: 0.07
+  gold_imitation_weight: 0.5
+  gold_strike_side: 0.0
+  gold_strike_base_weight: 0.0
+  gold_strike_walking_control: 0.0
+  gold_loss_leg: -1.0
+  gold_player_loss_probability: 0.0
+  gold_player_travel: 0.0
+  gold_player_speed: 0.0

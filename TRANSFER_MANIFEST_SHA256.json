@@ -1,0 +1,45 @@
+{
+  "package_root": "D:\\GoldSpider_Portable_Transfer",
+  "total_files": 2285,
+  "total_mb": 506.24,
+  "unity_version": "6000.4.0f1",
+  "onnx_showcase_scene": "ml-agents-release-4.0.3/Project/Assets/GoldSpider/Scenes/GoldSpiderOnnxShowcase.unity",
+  "key_files": {
+    "ml-agents-release-4.0.3/Project/Assets/GoldSpider/Scenes/GoldSpiderOnnxShowcase.unity": {
+      "bytes": 15007,
+      "sha256": "6bcd8a1419f961fc47fb69ad024c49f0ca64436eab5064dde1bf8da311eae5c3"
+    },
+    "ml-agents-release-4.0.3/Project/Assets/GoldSpider/NativePhysics/Models/GoldSpiderStompPPO-DistilledPostureV3.onnx": {
+      "bytes": 734738,
+      "sha256": "f9f798f6415e4a8982aba1951115c6e758e976aae50b508c23be092ddc49987e"
+    },
+    "ml-agents-release-4.0.3/Project/Assets/GoldSpider/NativePhysics/OnnxShowcase/OnnxShowcaseAgent.cs": {
+      "bytes": 23002,
+      "sha256": "d62740ecf3b680fd3ea3a983514a25db678145b5b7cc25ce4a2868cb6219db3c"
+    },
+    "ml-agents-release-4.0.3/Project/Assets/GoldSpider/NativePhysics/OnnxShowcase/OnnxShowcaseEffects.cs": {
+      "bytes": 5439,
+      "sha256": "b4fe8c3a42d61c953e922dcbf6e3be79a9ff1e5c9d106fb2caf25962f6b53510"
+    },
+    "ml-agents-release-4.0.3/Project/Assets/GoldSpider/NativePhysics/Editor/OnnxShowcaseSceneBuilder.cs": {
+      "bytes": 4938,
+      "sha256": "2e123113e76830fc2f573011680249b75f67c08b3941e8790e94ed5c875f204b"
+    },
+    "ml-agents-release-4.0.3/Project/results/GoldSpiderStomp8_PhysX_SupportOn_20261127_093506_64da9d70/GoldSpiderStompPPO/GoldSpiderStompPPO-2000011.pt": {
+      "bytes": 4331909,
+      "sha256": "d858ae1a736c3f5ecbd69b3135e3529017e3037827b4e48cea4d4cfbe13ffd92"
+    },
+    "ml-agents-release-4.0.3/Project/results/GoldSpiderStomp8_PhysX_Damage_YawAlign_DenseStomp_Mix0_Legs14_Posture_SupportOn_20261207_211126_751c818a/GoldSpiderStompPPO/GoldSpiderStompPPO-1000035.pt": {
+      "bytes": 4331717,
+      "sha256": "750e1bfeef2f7fe0d115d524e106c98d4df79b128e0729dda75017366fab1076"
+    },
+    "ml-agents-release-4.0.3/Project/results/GoldSpiderStomp8_PhysX_Damage_YawAlign_DenseStomp_Move12_Posture_SupportOn_20261207_142414_f1545e5f/GoldSpiderStompPPO/GoldSpiderStompPPO-2000022.pt": {
+      "bytes": 4331717,
+      "sha256": "a37864c8cbc1a74427877bf6f9ee8501ff352c6b7b41ff4db3fce7f2bb916199"
+    },
+    "ml-agents-release-4.0.3/Project/results/GoldSpiderStomp8_PhysX_DistilledSinglePolicy_PostureV3_20261207/GoldSpiderStompPPO/GoldSpiderStompPPO-DistilledPostureV3.pt": {
+      "bytes": 4331856,
+      "sha256": "19dd23171d2ccb16c7772c1d25d943904e31b2960283a5d7ed84727dfe96cc6f"
+    }
+  }
+}

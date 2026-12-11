@@ -1,0 +1,9 @@
+# Crawler gait research (nine areas)
+
+This is a separate ML-Agents PPO experiment based on the official Crawler body. It does not replace the original Crawler or the earlier ArcCrawlerResearch experiment. The 9-arena scene contains exactly one GameObject named `RewardObject`; every walking agent refers to its `CrawlerWalkReward` component. Edit the public values in the Inspector while Play is stopped, then save the new research scene. Play-mode changes are temporary unless saved separately.
+
+The default Crawler-style term uses the original structure: match the mean rigidbody velocity to the desired target velocity and multiply by the body's heading alignment. The separate procedural term evaluates a four-beat reference path for the four distal foot tips and contact timing. The phase is exposed to the policy and the bonus is gated by actual body movement and uprightness. Yellow markers show target foot positions; they have no collider and cannot push the Crawler. This is a hand-designed reference, not Embark's implementation, and it has not been shown to be physically feasible for every pose or terrain.
+
+`VelocityFacingWeight`, `ProceduralGaitWeight`, `TargetReachedBonus`, `FallPenalty`, `GroundSlipPenalty`, `ActionChangePenalty`, and `StepCost` are per-step/terminal reward settings; the other fields control the reference path. Default walking curriculum uses `terrain_difficulty=0` and `fault_probability=0`; later experiments can change them without changing the 221-observation and 28-action policy contract. A disabled motor has zero drive force. Evaluation on terrain, damage, or target striking is separate future work; this walking scene does not implement striking.
+
+Use distinct run IDs and output paths. Do not resume the old Crawler ONNX or ArcCrawlerThreeJoint run: this scene uses the `CrawlerGaitWalkV1` behavior and a different observation contract.
